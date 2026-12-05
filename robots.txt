@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adrianoaguiarpt.github.io/Site_matias/sitemap.xml
