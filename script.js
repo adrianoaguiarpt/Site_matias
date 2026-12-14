@@ -1,7 +1,6 @@
 (() => {
   const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const WHATSAPP = '5588996447659';
-  const MAPA = 'https://www.google.com/maps?q=R.+Marechal+Deodoro,+386,+S%C3%A3o+Pedro,+Camocim+-+CE&output=embed';
 
   // menu móvel
   const burger = $('#burger'), menu = $('#menu');
@@ -39,11 +38,5 @@
       `Nome: ${f.get('nome').trim()}`, `Atendimento para: ${f.get('publico')}`, `Modalidade: ${f.get('mod')}`, `Período: ${f.get('periodo')}`,
       d ? `Data desejada: ${d.split('-').reverse().join('/')}` : null].filter(l => l !== null).join('\n');
     window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
-  };
-
-  // mapa só carrega a pedido
-  $('#verMapa').onclick = e => {
-    const f = document.createElement('iframe'); f.src = MAPA; f.title = 'Mapa da Clínica José Linhares'; f.referrerPolicy = 'no-referrer-when-downgrade';
-    e.target.parentElement.replaceChildren(f);
   };
 })();
