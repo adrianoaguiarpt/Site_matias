@@ -50,7 +50,6 @@ p{color:var(--cinza)}
 .card{background:var(--papel);padding:38px 32px;display:flex;flex-direction:column;border-top:3px solid var(--tinta)}.card p{margin-bottom:26px}
 .num{font:500 italic 1.4rem Cormorant,serif;color:var(--selo);margin-bottom:34px}
 .link{margin-top:auto;align-self:flex-start;font-weight:700;font-size:.9rem;padding:12px 0;border-bottom:1px solid;text-decoration:none}.link::after{content:" →"}
-.provisorio{display:inline-block;background:#ffe58a;color:#3d3100;font-size:.7rem;font-weight:700;padding:2px 8px;margin-top:6px}
 .passos ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:34px;counter-reset:p}.passos li{counter-increment:p;border-top:1px solid #1212122e;padding-top:22px}
 .passos li::before{content:counter(p,upper-roman);display:block;font:500 3rem Cormorant,serif;color:var(--selo)}.passos b{font:600 1.5rem Cormorant,serif}
 .escuro{background:var(--tinta);color:var(--papel)}.escuro p,.escuro .eyebrow{color:#cdcbc4}
